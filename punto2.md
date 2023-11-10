@@ -1,0 +1,55 @@
+### 1. Creación de un Nuevo Tag
+**Escenario:** Verificar la funcionalidad que permite a los usuarios crear un nuevo tag en la aplicación.
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+* Navegación a Tags: Se dirige a la sección de tags.
+* Creación del Tag: Selecciona la opción para crear un nuevo tag.
+* Ingreso de Detalles: Introduce el nombre del tag ("Camiones"), el color ("38C52D") y una descripción.
+* Guardado: Guarda el nuevo tag creado.
+
+### 2. Creación de un Nuevo Draft
+
+**Escenario:** Probar la habilidad del usuario para crear y publicar un draft.
+
+**Pasos del Escenario:**
+
+* Acceso y Autenticación: El usuario accede e inicia sesión.
+* Navegación a Drafts: Se mueve a la sección de drafts.
+* Creación de Draft: Elige la opción para crear un nuevo draft.
+* Edición y Publicación: Rellena el título y el contenido del draft y procede a publicarlo.
+
+### 3. Cambio de Nombre de Perfil
+
+**Escenario:** Evaluar la capacidad del usuario de modificar su nombre de perfil en la configuración.
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión en la Aplicación: El usuario se loguea en el sistema.
+* Acceso al Perfil de Usuario: Accede a la configuración de su perfil.
+* Modificación del Nombre: Cambia su nombre de perfil a "Carlos Campos".
+* Guardar Cambios: Guarda la nueva configuración de perfil.
+
+### 4. Creación de un Nuevo Post
+
+**Escenario:** Comprobar si el usuario puede crear y publicar con éxito un nuevo post.
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión y Navegación: El usuario entra a su cuenta y se dirige a la sección de creación de posts.
+* Creación del Post: Selecciona la opción para crear un nuevo post.
+* Rellenado de Información: Ingresa el título del post y su contenido.
+* Publicación: Publica el post y confirma la acción.
+
+### 5. Creación de un Nuevo Miembro
+
+**Escenario:** Asegurar que los usuarios puedan añadir nuevos miembros a la plataforma.
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación a Miembros: Se dirige a la sección de miembros.
+* Adición de un Nuevo Miembro: Escoge la opción para añadir un nuevo miembro.
+* Introducción de Datos: Completa la información del miembro, incluyendo nombre, correo electrónico y una nota personal.
+* Guardado del Miembro: Guarda los detalles del nuevo miembro.
