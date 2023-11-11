@@ -53,3 +53,68 @@
 * Adición de un Nuevo Miembro: Escoge la opción para añadir un nuevo miembro.
 * Introducción de Datos: Completa la información del miembro, incluyendo nombre, correo electrónico y una nota personal.
 * Guardado del Miembro: Guarda los detalles del nuevo miembro.
+
+### 6. Edición Tag modo alternativo
+
+**Escenario:** Permitir que un usuario pueda realizar la edición de un tag existente.
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación a tags: Ingresar a tags
+* Buscar contenido: Seleccionar la palabra ContenidoX que es el texto seleccionado como estrategia para encontrar el tag a modificar
+* Ingresar cambio: Se realiza el cambio por el nuevo texto
+* Guardar: se hace clic en guardar
+
+
+### 7. Seleccionar DarkMode
+
+**Escenario:** Permitir que un usuario pueda seleccionar el modo de visualización entre darkmode y normal
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Selección darkMode: cambiar el modo de visualización.
+* Selección normal: Volver a cambiar el modo de visualización normal.
+
+
+### 8. Cambiar el titulo del sitio
+
+**Escenario:** Permitir que un usuario pueda realizar el cambio del sitio
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación: Seleccionar a cambiar la configuración.
+* Navegación: Dirigirse a configuración general.
+* Navegación: Expandir el panel de "Site Configuration"
+* Ingresar: Nuevo nombre del sitio
+* Salvar: Guardar el cambio realizado
+
+ 
+### 9. Invitar a un nuevo colaborador
+
+**Escenario:** Permitir que se pueda enviar una invitación por correo para contribuir
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación: Seleccionar a cambiar la configuración.
+* Navegación: Dirigirse a Staff
+* Navegación: Seleccionar invitar persona
+* Ingresar: correo electrónico de la persona a invitar
+* Seleccionar: el tipo de invitación que para este caso es "contributor"
+* Enviar: Enviar la invitación
+
+
+### 10. Cancelar invitación a contribuir pendiente
+
+**Escenario:** Como usuario poder cancelar una invitación enviada antes de ser aceptada
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación: Seleccionar a cambiar la configuración.
+* Navegación: Dirigirse a Staff
+* Revocar: Seleccionar la opción de revocar la invitación
+
