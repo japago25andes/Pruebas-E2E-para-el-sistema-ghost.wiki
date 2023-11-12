@@ -154,3 +154,15 @@
 * Ingreso de nuevo idioma: Ingresa el idioma deseado, en este caso "es".
 * Guardado: Guarda el nuevo idioma.
 
+### 14. Crear post con botón
+**Escenario:** Verificar la funcionalidad que permite a los usuarios crear un post con un botón
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+* Navegación a Post: Se dirige a la sección de posts
+* Navegación a Nuevo Post: Se dirige a la sección de nuevo post
+* Ingreso de titulo: Ingresa un titulo.
+* Añade un botón: Añade un botón al post
+* Publicar: Publica el post
+* Confirmar publicación: confirmar publicación
