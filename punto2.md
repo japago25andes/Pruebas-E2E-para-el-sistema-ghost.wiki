@@ -144,3 +144,13 @@
 * Ingreso de Metada: Introduce Meta title y Meta description.
 * Guardado: Guarda el nuevo tag creado.
 
+### 13. Cambiar el lenguaje de publicación
+**Escenario:** Verificar la funcionalidad que permite a los usuarios cambiar el lenguaje de publicación
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+* Navegación a Configuración: Se dirige al icono de configuración y le da click.
+* Ingreso de nuevo idioma: Ingresa el idioma deseado, en este caso "es".
+* Guardado: Guarda el nuevo idioma.
+
