@@ -132,3 +132,15 @@
 * Ingreso de Detalles: Introduce el nombre del tag ("Trafico"), el color ("FFFFFF") y una descripción.
 * Guardado: Guarda el nuevo tag creado.
 
+### 12. Creación de un Nuevo Tag con metadata
+**Escenario:** Verificar la funcionalidad que permite a los usuarios crear un nuevo tag con metadata
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+* Navegación a Tags: Se dirige a la sección de tags.
+* Creación del Tag: Selecciona la opción para crear un nuevo tag.
+* Ingreso de Detalles: Introduce el nombre del tag ("Trafico"), el color ("FFFFFF") y una descripción.
+* Ingreso de Metada: Introduce Meta title y Meta description.
+* Guardado: Guarda el nuevo tag creado.
+
