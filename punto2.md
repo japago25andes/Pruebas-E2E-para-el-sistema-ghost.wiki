@@ -9,6 +9,8 @@
 * Ingreso de Detalles: Introduce el nombre del tag ("Camiones"), el color ("38C52D") y una descripción.
 * Guardado: Guarda el nuevo tag creado.
 
+
+
 ### 2. Creación de un Nuevo Draft
 
 **Escenario:** Probar la habilidad del usuario para crear y publicar un draft.
@@ -117,4 +119,16 @@
 * Navegación: Seleccionar a cambiar la configuración.
 * Navegación: Dirigirse a Staff
 * Revocar: Seleccionar la opción de revocar la invitación
+
+### 11. Creación de un Nuevo Tag interno
+**Escenario:** Verificar la funcionalidad que permite a los usuarios crear un nuevo tag interno en la aplicación.
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+* Navegación a Tags: Se dirige a la sección de tags.
+* Navegación a Internal Tags: Se dirige a la sección de internal tags.
+* Creación del Tag: Selecciona la opción para crear un nuevo tag.
+* Ingreso de Detalles: Introduce el nombre del tag ("Trafico"), el color ("FFFFFF") y una descripción.
+* Guardado: Guarda el nuevo tag creado.
 
