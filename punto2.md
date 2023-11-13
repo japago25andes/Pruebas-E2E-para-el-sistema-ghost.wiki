@@ -166,3 +166,72 @@
 * Añade un botón: Añade un botón al post
 * Publicar: Publica el post
 * Confirmar publicación: confirmar publicación
+
+###16. Edición de Publicaciones
+**Escenario:**Los usuarios pueden editar las publicaciones existentes, cambiar el contenido, el formato y actualizar la información según sea necesario.
+
+**Pasos del Escenario:**
+
+* Inicio de Sesión: El usuario inicia sesión en la plataforma.
+*Navegación a Publicaciones: Accede a la sección de publicaciones existentes.
+*Selección de Publicación: Elige la publicación que desea editar.
+*Edición de Contenido: Realiza las modificaciones necesarias en el contenido, formato u otra información.
+*Guardado de Cambios: Guarda los cambios realizados en la publicación.
+*Verificación: Verifica que los cambios se hayan guardado correctamente y sean visibles en el blog.
+
+### 17. Listado de Publicaciones en Ghost
+
+**Escenario:** Los usuarios pueden ver un listado de todas las publicaciones en la aplicación.
+
+**Pasos del Escenario:**
+
+*Inicio de Sesión:** El usuario inicia sesión en la plataforma.
+*Navegación a Publicaciones:** Accede a la sección de publicaciones existentes.
+*Selección de Publicación:** Elige la opción para ver todas las publicaciones.
+*Verificación del Listado:** Verifica que se muestre un listado con todas las publicaciones.
+*Visualización de Publicaciones:** Comprueba que se muestren correctamente todas las publicaciones publicadas en el blog.
+*Validación de la Lista:** Asegura que la lista contenga la información relevante de cada publicación, como título, fecha de publicación, y otras características necesarias.
+*Confirmación de Visibilidad:** Confirma que todas las publicaciones sean visibles y accesibles desde el listado.
+*Verificación de Tiempo de Espera:** Elimina cualquier espera innecesaria que pueda afectar la velocidad de ejecución de la prueba.
+
+### 18. Edición de una Etiqueta Existente en Ghost
+
+**Escenario:** Los usuarios pueden editar una etiqueta existente en la aplicación.
+
+**Pasos del Escenario:**
+
+*Inicio de Sesión:** El usuario inicia sesión en la plataforma.
+*Navegación a Etiquetas:** Accede a la sección de etiquetas.
+*Selección de Etiqueta:** Selecciona la opción para gestionar etiquetas.
+*Elección de Etiqueta Existente:** Elige la etiqueta existente llamada "Etiqueta existente".
+*Edición de Color:** Modifica el color de la etiqueta a "9900FF".
+*Guardado de Cambios:** Guarda los cambios realizados en la etiqueta.
+*Verificación de Tiempo de Espera:** Elimina cualquier espera innecesaria que pueda afectar la velocidad de ejecución de la prueba.
+
+### 19. Listado de Etiquetas en Ghost
+
+**Escenario:** Los usuarios pueden ver un listado de todas las etiquetas en la aplicación.
+
+**Pasos del Escenario:**
+
+*Inicio de Sesión:** El usuario inicia sesión en la plataforma.
+*Navegación a Etiquetas:** Accede a la sección de etiquetas.
+*Verificación del Listado:** Verifica que se muestre un listado con todas las etiquetas.
+*Visualización de Etiquetas:** Comprueba que se muestren correctamente todas las etiquetas disponibles.
+*Validación de la Lista:** Asegura que la lista contenga la información relevante de cada etiqueta, como nombre, color, y otras características necesarias.
+*Confirmación de Visibilidad:** Confirma que todas las etiquetas sean visibles y accesibles desde el listado.
+*Verificación de Tiempo de Espera:** Elimina cualquier espera innecesaria que pueda afectar la velocidad de ejecución de la prueba.
+
+### 20. Integraciones y Plugins en Ghost
+
+**Escenario:** Los usuarios pueden integrar la aplicación con otras herramientas y añadir plugins.
+
+**Pasos del Escenario:**
+
+*Inicio de Sesión:** El usuario inicia sesión en la plataforma.
+*Navegación a Integraciones y Plugins:** Accede a la sección de integraciones y plugins.
+*Verificación del Listado:** Verifica que se muestre un listado con todas las integraciones y plugins disponibles.
+*Visualización de Opciones:** Comprueba que se muestren correctamente todas las opciones de integraciones y plugins.
+*Validación de la Lista:** Asegura que la lista contenga la información relevante de cada integración y plugin, como nombre, descripción y otras características necesarias.
+*Confirmación de Visibilidad:** Confirma que todas las integraciones y plugins sean visibles y accesibles desde el listado.
+*Verificación de Tiempo de Espera:** Elimina cualquier espera innecesaria que pueda afectar la velocidad de ejecución de la prueba.
