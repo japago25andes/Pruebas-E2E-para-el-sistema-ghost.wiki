@@ -167,6 +167,19 @@
 * Publicar: Publica el post
 * Confirmar publicación: confirmar publicación
 
+### 15. Cambiar el titulo del sitio
+
+**Escenario:** Permitir que un usuario pueda realizar el cambio del sitio
+
+**Pasos del Escenario:**
+
+* Autenticación en el Sistema: El usuario inicia sesión.
+* Navegación: Seleccionar a cambiar la configuración.
+* Navegación: Dirigirse a configuración general.
+* Navegación: Expandir el panel de "Site Configuration"
+* Ingresar: Nuevo nombre del sitio
+* Salvar: Guardar el cambio realizado
+
 ### 16. Edición de Publicaciones
 **Escenario:** Los usuarios pueden editar las publicaciones existentes, cambiar el contenido, el formato y actualizar la información según sea necesario.
 
