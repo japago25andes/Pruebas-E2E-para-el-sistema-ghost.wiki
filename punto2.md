@@ -9,8 +9,6 @@
 * Ingreso de Detalles: Introduce el nombre del tag ("Camiones"), el color ("38C52D") y una descripción.
 * Guardado: Guarda el nuevo tag creado.
 
-
-
 ### 2. Creación de un Nuevo Draft
 
 **Escenario:** Probar la habilidad del usuario para crear y publicar un draft.
@@ -180,17 +178,16 @@
 * Ingresar: Nuevo nombre del sitio
 * Salvar: Guardar el cambio realizado
 
-### 16. Edición de Publicaciones
-**Escenario:** Los usuarios pueden editar las publicaciones existentes, cambiar el contenido, el formato y actualizar la información según sea necesario.
+### 16. Creación de un Nuevo Draft
+
+**Escenario:** Probar la habilidad del usuario para crear y publicar un draft.
 
 **Pasos del Escenario:**
 
-* Inicio de Sesión: El usuario inicia sesión en la plataforma.
-* Navegación a Publicaciones: Accede a la sección de publicaciones existentes.
-* Selección de Publicación: Elige la publicación que desea editar.
-* Edición de Contenido: Realiza las modificaciones necesarias en el contenido, formato u otra información.
-* Guardado de Cambios: Guarda los cambios realizados en la publicación.
-* Verificación: Verifica que los cambios se hayan guardado correctamente y sean visibles en el blog.
+* Acceso y Autenticación: El usuario accede e inicia sesión.
+* Navegación a Drafts: Se mueve a la sección de drafts.
+* Creación de Draft: Elige la opción para crear un nuevo draft.
+* Edición y Publicación: Rellena el título y el contenido del draft y procede a publicarlo.
 
 ### 17. Listado de Publicaciones
 **Escenario:** Los usuarios pueden ver un listado de todas las publicaciones en la aplicación.
