@@ -1,4 +1,4 @@
-# HERRAMIENTA: BACKSTOP JS (Revisar la parte 'Issues' para mayor información sobre los reportes de incidencia)
+# HERRAMIENTA: BACKSTOP JS (Revisar la sección 'Issues' para mayor información sobre los reportes de incidencia)
 
 ## 1. Creación de nuevo Tag 
 
