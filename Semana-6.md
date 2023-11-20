@@ -1,4 +1,4 @@
-Por favor siga cada uno de los links:
+## Por favor siga cada uno de los links:
 
 * [En la wiki se encuentra la descripción de las funcionalidades de GHOST que se incluyen en las pruebas de esta semana.](punto1)
 * [El Release del repositorio tiene el código de los 40 escenarios de prueba de la semana pasada modificados para la toma de screenshots. Los escenarios son funcionales y en el readme del repo se detallan las instrucciones para ejecutarlos. Estas instrucciones deben llevar a la ejecución de los escenarios. De lo contrario no se darán los puntos.]() **<u> Estan localizadas en las carpetas setKraken y setCypress </u>**
