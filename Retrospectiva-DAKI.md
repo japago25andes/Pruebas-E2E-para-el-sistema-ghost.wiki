@@ -13,7 +13,7 @@
 
 ### Deberíamos mantener (Keep):
 - El compromiso con del equipo en el desarrollo de los entregables semanales.
-- El enfoque en la colaboración en el equipo para resolver problemas y mejorar continuamente el proceso de pruebas.
+- El enfoque de colaboración en el equipo para resolver problemas y mejorar continuamente el proceso de pruebas.
 - La documentación clara y detallada de los procedimientos y resultados de las pruebas y su integración en la Wiki del proyecto.
 
 ### Mejoras que debemos implementar (Improve):
