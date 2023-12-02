@@ -1,24 +1,21 @@
 # Retrospectiva DAKI
 
-## Fecha: [Fecha de la retrospectiva]
+## Fecha: 01/12/2023
 
 ### Deberíamos seguir haciendo (Do):
-- Realizar pruebas exhaustivas de funcionalidad en cada nueva característica implementada.
+- Realizar pruebas exhaustivas de cada funcionalidad de GHOST.
 - Mantener una comunicación abierta y constante entre el equipo de desarrollo y el equipo de pruebas para identificar y solucionar problemas de manera proactiva.
-- Utilizar herramientas de automatización para agilizar y mejorar la eficiencia de las pruebas.
-- Documentar meticulosamente los casos de prueba y los resultados de las pruebas realizadas.
+- Documentar detalladamente los escenarios de prueba y los resultados de las pruebas realizadas.
 
 ### Acciones que debemos empezar a hacer (Action):
-- Implementar pruebas de regresión automatizadas para garantizar que las actualizaciones no afecten las funcionalidades existentes.
-- Programar sesiones periódicas de revisión de código entre los equipos de desarrollo y pruebas para identificar áreas de mejora en el código desde una perspectiva de pruebas.
+- Programar sesiones periódicas de revisión de código para identificar áreas de mejora.
 - Explorar y adoptar nuevas herramientas o técnicas de pruebas que puedan mejorar la cobertura y la calidad de las pruebas realizadas.
 
 ### Deberíamos mantener (Keep):
-- El compromiso con la calidad del software mediante pruebas rigurosas y exhaustivas.
-- El enfoque en la colaboración entre equipos para resolver problemas y mejorar continuamente el proceso de pruebas.
-- La documentación clara y detallada de los procedimientos y resultados de las pruebas.
+- El compromiso con del equipo en el desarrollo de los entregables semanales.
+- El enfoque en la colaboración en el equipo para resolver problemas y mejorar continuamente el proceso de pruebas.
+- La documentación clara y detallada de los procedimientos y resultados de las pruebas y su integración en la Wiki del proyecto.
 
 ### Mejoras que debemos implementar (Improve):
-- Reducir el tiempo de ejecución de las pruebas mediante la optimización de los casos de prueba y la infraestructura de pruebas.
-- Incorporar métricas de calidad adicionales para evaluar la eficacia de las pruebas.
+- La práctica de revisar y actualizar regularmente los escenarios de prueba para reflejar cambios que podrían surgir.
 - Establecer un sistema de retroalimentación más eficiente para asegurar que los problemas identificados en las pruebas se aborden y resuelvan rápidamente.
