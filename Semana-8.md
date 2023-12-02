@@ -16,4 +16,4 @@
 
 * [Se reportan, en el sistema de registro de incidencias, por lo menos 20 issues para la versión bajo pruebas.]()
 
-* [Retrospectiva DAKI.] (Retrospectiva DAKI.)
+* [Retrospectiva DAKI.] (https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/wiki/Retrospectiva-DAKI)
