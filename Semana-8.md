@@ -1,12 +1,12 @@
 ## Por favor siga cada uno de los links:
 
-* [La estrategia de pruebas sigue el formato dado: **Plantilla estrategia de pruebas.**](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/releases/tag/v4.0.0)
+* [La estrategia de pruebas sigue el formato dado: **Plantilla estrategia de pruebas.**](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/blob/main/setPruebasSemana8/estrategiaDePruebas.docx)
 
 * [La estrategia de pruebas son coherentes con el presupuesto de pruebas dado.](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/releases/tag/v4.0.0)
 
 * [La estrategia de pruebas incluyen el uso de pruebas manuales, pruebas de reconocimiento, pruebas E2E, VRT y escenarios de validación de datos.](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/releases/tag/v4.0.0)
 
-* [El repositorio incluye el inventario de pruebas manuales: **Inventario de pruebas exploratorias.**](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/releases/tag/v4.0.0)
+* [El repositorio incluye el inventario de pruebas manuales: **Inventario de pruebas exploratorias.**](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/blob/main/setPruebasSemana8/semana1/dia1/setPruebas/Inventario-pruebas-exploratorias.xlsx)
 
 * [El repositorio incluye el código que soporta la ejecución de la estrategia de pruebas.](https://github.com/japago25andes/Pruebas-E2E-para-el-sistema-ghost/releases/tag/v4.0.0)
 
