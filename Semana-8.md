@@ -12,7 +12,7 @@
 
 * [El código que soporta la ejecución de la estrategia de pruebas es funcional y en el readme del repo se detallan las instrucciones para ejecutarlos. Estas instrucciones deben llevar a la ejecución de los escenarios. De lo contrario no se darán los puntos.]()
 
-* [Se entrega el video que describe: (i) la estrategias de pruebas; (ii) los resultados de la estrategia para la semana 1; (iii) análisis de los pros/contras de las herramientas usadas; (iv) limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas. El video es coherente con la estrategia propuesta.]()
+* [Se entrega el video que describe: (i) la estrategias de pruebas; (ii) los resultados de la estrategia para la semana 1; (iii) análisis de los pros/contras de las herramientas usadas; (iv) limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas. El video es coherente con la estrategia propuesta.](https://youtu.be/oUYC5eOi2uo)
 
 * [Se reportan, en el sistema de registro de incidencias, por lo menos 20 issues para la versión bajo pruebas.]()
 
